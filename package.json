@@ -1,0 +1,36 @@
+{
+  "name": "legal-doc-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "axios": "^1.7.2",
+    "lucide-react": "^0.395.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-dropzone": "^14.2.3",
+    "react-scripts": "^5.0.1",
+    "react-toastify": "^10.0.5",
+    "recharts": "^2.12.7",
+    "webpack-dev-server": "^4.15.1"
+  },
+  "scripts": {
+    "start": "cross-env HOST=localhost react-scripts start",
+    "build": "react-scripts build"
+  },
+  "proxy": "http://localhost:8000",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version"
+    ]
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
